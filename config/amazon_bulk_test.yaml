@@ -1,0 +1,15 @@
+# 小规模批量测试（2 关键词 × 5 条）
+batch_name: test_bulk_small
+marketplace: www.amazon.com
+headless: "1"
+require_num_per_keyword: 5
+delay_between_keywords_sec: 10
+jitter_sec: 3
+max_consecutive_blocks: 5
+block_pause_sec: 30
+resume: true
+merge_master_jsonl: true
+
+keywords:
+  - usb cable
+  - phone holder

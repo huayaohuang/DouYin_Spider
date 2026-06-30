@@ -1,0 +1,18 @@
+# 小规模测试（2 词 × 15 条，约 30 条，用于验证 bulk 链路）
+batch_name: malatang_test_small
+product_name: 麻辣烫
+product_keywords: [麻辣烫, 探店]
+target_total: 30
+require_num_per_keyword: 15
+require_num_per_user_keyword: 10
+delay_between_keywords_sec: 5
+crawl_mode: normal
+sort_type: "1"
+resume: true
+sync_cookie_on_verify: true
+user_fans: ""
+work_keywords:
+  - 麻辣烫
+  - 美食探店
+user_search_keywords:
+  - 美食博主

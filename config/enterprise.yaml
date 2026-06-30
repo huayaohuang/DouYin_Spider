@@ -1,0 +1,18 @@
+# 企业级爬虫任务队列配置
+worker:
+  poll_interval_sec: 2
+  max_retries: 3
+  worker_id: ""          # 空则自动生成 hostname-pid
+  job_lease_sec: 600     # 单任务最长执行时间（超时后可被回收）
+
+rate_limit:
+  douyin_requests_per_min: 30
+  amazon_requests_per_min: 20
+  xhs_requests_per_min: 20
+
+circuit_breaker:
+  fail_threshold: 5      # 连续失败 N 次暂停该平台
+  cooldown_sec: 300
+
+queue:
+  db_path: "datas/enterprise/crawl_jobs.db"

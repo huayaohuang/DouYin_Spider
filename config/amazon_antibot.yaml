@@ -1,0 +1,55 @@
+# Amazon 反爬问题参考 — 运行时事件写入 datas/amazon_antibot.jsonl
+issues:
+  - code: robot_check
+    name: Robot Check / 图片验证码
+    symptoms: [Robot Check, Enter the characters, captcha form]
+    trigger: 短时间大量请求、headless、新 IP、无登录态
+    mitigation: 可见 Chrome 手动过验证；降低频率；复用 .amazon_chrome_profile
+
+  - code: soft_block
+    name: 软封禁（页面正常但无商品）
+    symptoms: [搜索页无 data-asin 卡片, 持续 0 条解析]
+    trigger: IP/指纹被标记，返回空壳页面
+    mitigation: 换 IP/代理；暂停 30~60 分钟；login 刷新 Cookie
+
+  - code: signin_wall
+    name: 强制登录墙
+    symptoms: [Sign in, email, password 表单]
+    trigger: 详情页或高频搜索触发
+    mitigation: python run_amazon.py login；保持登录态 Profile
+
+  - code: rate_limit
+    name: 限速 / 503
+    symptoms: [503, Service Unavailable, Too Many Requests]
+    trigger: 关键词切换过快、详情页无间隔
+    mitigation: 增大 delay_between_keywords；使用 rate_limiter 令牌桶
+
+  - code: pagination_block
+    name: 分页被封
+    symptoms: [no_next_page 过早出现, 仅 1 页有数据]
+    trigger: 单关键词翻页过多
+    mitigation: 单关键词 require_num 降至 48 以内；关键词间休息
+
+  - code: ip_ban
+    name: IP 硬封
+    symptoms: [连续多关键词 0 条, 各页面均异常]
+    trigger: 数据中心 IP、同一 IP 长期高频
+    mitigation: 住宅代理；多账号多 Profile 轮换
+
+  - code: headless_detect
+    name: Headless 指纹识别
+    symptoms: [headless 下 captcha 率远高于可见模式]
+    trigger: headless=True 且无 warmed profile
+    mitigation: 首批用 headless=0 养号；或 stealth 插件（未内置）
+
+  - code: sorry_page
+    name: Sorry 错误页
+    symptoms: [Sorry! Something went wrong!, 页面空白 0 卡片]
+    trigger: 连续压测后临时限速，介于软封与硬封之间
+    mitigation: 暂停 10~30 分钟；降低并发；词间 delay 60s+
+
+  - code: data_quality_drop
+    name: 数据降级（缺价/缺评）
+    symptoms: [大量 sponsored 卡片无价格, review_count=0]
+    trigger: 非完全封禁，部分字段被隐藏
+    mitigation: 用 detail 任务补全；接受部分缺字段

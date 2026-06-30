@@ -1,0 +1,48 @@
+# 麻辣烫产品推广 · 美食达人发现 — 抖音批量爬取配置
+# 用法: python run_douyin_bulk.py --config config/douyin_bulk_malatang.example.yaml
+
+batch_name: malatang_kol_campaign
+product_name: 麻辣烫
+product_keywords:
+  - 麻辣烫
+  - 麻辣烫
+  - 杨国福
+  - 张亮麻辣烫
+  - 骨汤麻辣烫
+
+# 目标：合并去重后 ≥1000 条作品
+target_total: 1000
+require_num_per_keyword: 120
+require_num_per_user_keyword: 40
+delay_between_keywords_sec: 25
+jitter_sec: 8
+crawl_mode: normal
+sort_type: "1"   # 最多点赞
+resume: true
+sync_cookie_on_verify: true
+
+# 达人粉丝段（user_search 可选）: 空=不限；1w_10w / 10w_100w 等
+user_fans: "1w_10w"
+
+# 作品搜索词 — 覆盖产品 + 垂类 + 竞品
+work_keywords:
+  - 麻辣烫
+  - 麻辣烫探店
+  - 麻辣烫推荐
+  - 杨国福麻辣烫
+  - 张亮麻辣烫
+  - 美食探店
+  - 美食博主推荐
+  - 吃货日常
+  - 深夜食堂
+  - 平价美食
+
+# 也可从文件加载（与 work_keywords 二选一或合并，文件优先）
+keyword_file: config/douyin_bulk_keywords_malatang.txt
+
+# 达人搜索词 — 补充 user_search 达人池
+user_search_keywords:
+  - 美食博主
+  - 麻辣烫博主
+  - 探店博主
+  - 吃货博主

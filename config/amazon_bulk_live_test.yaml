@@ -1,0 +1,24 @@
+# 大规模实战测试：10 词 × 40 条，词间 35s
+batch_name: live_test_20260616
+marketplace: www.amazon.com
+headless: "1"
+require_num_per_keyword: 40
+delay_between_keywords_sec: 35
+jitter_sec: 10
+max_consecutive_blocks: 2
+block_pause_sec: 300
+resume: true
+merge_master_jsonl: true
+data_source: auto
+
+keywords:
+  - wireless earbuds
+  - usb c hub
+  - power bank
+  - bluetooth speaker
+  - yoga mat
+  - coffee maker
+  - desk lamp
+  - phone case
+  - kitchen knife
+  - running shoes

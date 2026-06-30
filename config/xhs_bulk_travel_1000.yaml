@@ -1,0 +1,38 @@
+# 小红书旅游赛道 — 目标 1000 条去重笔记
+batch_name: xhs_travel_1000
+target_total: 1000
+require_num_per_keyword: 55
+delay_between_keywords_sec: 12
+jitter_sec: 4
+sort: general
+headless: false
+resume: true
+crawl_mode: fast          # safe | normal | fast
+block_on_quality_fail: false
+
+keywords:
+  - 旅游攻略
+  - 周末去哪玩
+  - 自驾旅行
+  - 露营攻略
+  - 川西旅行
+  - 云南旅游
+  - 三亚攻略
+  - 成都周边游
+  - 西藏旅游
+  - 海岛度假
+  - 亲子旅行
+  - 穷游攻略
+  - 旅行必备清单
+  - 小众旅行地
+  - 特种兵旅游
+  - 自由行攻略
+  - 古镇旅游
+  - 城市漫步
+  - 户外徒步
+  - 冬季旅游
+  - 春季赏花
+  - 高铁游
+  - 民宿推荐
+  - 香港旅游
+  - 新疆旅游

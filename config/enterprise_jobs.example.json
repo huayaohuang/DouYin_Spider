@@ -1,0 +1,68 @@
+[
+  {
+    "platform": "douyin",
+    "task_type": "bulk",
+    "priority": 3,
+    "payload": {
+      "config": "config/douyin_bulk_malatang.example.yaml"
+    }
+  },
+  {
+    "platform": "douyin",
+    "task_type": "search",
+    "priority": 2,
+    "payload": {
+      "query": "美食",
+      "require_num": 20,
+      "excel_name": "ent_douyin_food",
+      "crawl_mode": "safe",
+      "save_choice": "excel",
+      "use_browser": "0"
+    }
+  },
+  {
+    "platform": "douyin",
+    "task_type": "live_search",
+    "priority": 1,
+    "payload": {
+      "query": "带货",
+      "require_num": 15,
+      "excel_name": "ent_douyin_live",
+      "crawl_mode": "safe"
+    }
+  },
+  {
+    "platform": "douyin",
+    "task_type": "feed",
+    "priority": 1,
+    "payload": {
+      "require_num": 30,
+      "refresh_rounds": 2,
+      "excel_name": "ent_douyin_feed",
+      "crawl_mode": "safe"
+    }
+  },
+  {
+    "platform": "amazon",
+    "task_type": "search",
+    "priority": 2,
+    "payload": {
+      "query": "bluetooth speaker",
+      "require_num": 15,
+      "excel_name": "ent_bluetooth_speaker",
+      "headless": "1",
+      "no_jsonl": false
+    }
+  },
+  {
+    "platform": "amazon",
+    "task_type": "search",
+    "priority": 1,
+    "payload": {
+      "query": "usb c cable",
+      "require_num": 15,
+      "excel_name": "ent_usb_cable",
+      "headless": "1"
+    }
+  }
+]

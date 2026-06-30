@@ -1,0 +1,10 @@
+{
+  "github_username": "你的GitHub用户名",
+  "github_token": "ghp_xxxxxxxxxxxxxxxxxxxx",
+  "repo_name": "DouYin_Spider",
+  "repo_description": "抖音/小红书/Amazon 数据采集与 Dashboard",
+  "private": false,
+  "commit_message": "Initial commit: DouYin Spider project",
+  "branch": "main",
+  "skip_create_repo": false
+}

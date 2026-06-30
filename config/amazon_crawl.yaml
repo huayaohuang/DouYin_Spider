@@ -1,0 +1,21 @@
+# Amazon 大规模采集配置
+# 单关键词搜索页实际上限（Amazon 反爬建议 ≤48）
+single_keyword_max: 48
+max_pages_per_keyword: 25
+results_per_page_hint: 16
+target_total_max: 10000
+
+bulk:
+  require_num_per_keyword: 48
+  delay_between_keywords_sec: 30
+  jitter_sec: 10
+  requests_per_min: 15
+  page_delay_sec: 1.5
+  max_consecutive_blocks: 3
+  block_pause_sec: 600
+
+large_crawl:
+  auto_expand_keywords: true
+  min_keywords_for_500_plus: 8
+  dedup_yield_factor: 0.55
+  max_expand_rounds: 5

@@ -1,0 +1,19 @@
+# 实战小规模：5 词 × 30 条（新 Profile 或恢复后使用）
+batch_name: live_test_5x30
+marketplace: www.amazon.com
+headless: "1"
+require_num_per_keyword: 30
+delay_between_keywords_sec: 40
+jitter_sec: 8
+max_consecutive_blocks: 2
+block_pause_sec: 180
+resume: true
+merge_master_jsonl: true
+data_source: auto
+
+keywords:
+  - wireless earbuds
+  - usb c hub
+  - power bank
+  - yoga mat
+  - desk lamp

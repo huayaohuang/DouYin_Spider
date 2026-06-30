@@ -1,0 +1,24 @@
+# Amazon 大规模批量爬取配置示例
+# 用法: python run_amazon.py bulk --config config/amazon_bulk.example.yaml
+
+batch_name: demo_bulk_20260616
+marketplace: www.amazon.com
+headless: "1"              # 大量爬取建议先 login 养 profile 再用 headless
+require_num_per_keyword: 50
+delay_between_keywords_sec: 45   # 关键词间隔（秒），建议 30~120
+jitter_sec: 15                   # 随机抖动上限
+max_consecutive_blocks: 3        # 连续反爬 N 次后暂停整批
+block_pause_sec: 600             # 触发暂停后等待秒数
+resume: true                     # 断点续爬
+merge_master_jsonl: true
+data_source: auto   # auto | dom | api         # 合并到 master.jsonl
+
+keywords:
+  - wireless earbuds
+  - usb c cable
+  - bluetooth speaker
+  - power bank
+  - laptop stand
+
+# 或从文件加载（二选一，file 优先）:
+# keyword_file: config/amazon_bulk_keywords.example.txt

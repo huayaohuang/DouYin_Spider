@@ -1,0 +1,10 @@
+# Amazon 选品/调研预设关键词
+niches:
+  - name: 电子数码
+    keywords: [wireless earbuds, usb c hub, power bank, bluetooth speaker]
+  - name: 家居厨房
+    keywords: [coffee maker, air fryer, kitchen organizer, vacuum storage bags]
+  - name: 运动户外
+    keywords: [yoga mat, resistance bands, hiking backpack, water bottle]
+  - name: 美妆个护
+    keywords: [vitamin c serum, electric toothbrush, hair dryer, sunscreen spf 50]

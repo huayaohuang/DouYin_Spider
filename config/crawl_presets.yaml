@@ -1,0 +1,49 @@
+# 爬虫速率预设（个人项目向企业级「策略可配置」靠拢）
+# 用法: -a crawl_mode=safe | normal | fast | benchmark
+
+safe:
+  CONCURRENT_REQUESTS: 1
+  CONCURRENT_REQUESTS_PER_DOMAIN: 1
+  DOWNLOAD_DELAY: 2.5
+  DOUYIN_JITTER_MIN: 1.0
+  DOUYIN_JITTER_MAX: 3.0
+  AUTOTHROTTLE_TARGET_CONCURRENCY: 1.0
+  hint: "日常推荐：低触发风控，适合搜索与 Dashboard"
+
+normal:
+  CONCURRENT_REQUESTS: 2
+  CONCURRENT_REQUESTS_PER_DOMAIN: 1
+  DOWNLOAD_DELAY: 1.0
+  DOUYIN_JITTER_MIN: 0.3
+  DOUYIN_JITTER_MAX: 1.5
+  AUTOTHROTTLE_TARGET_CONCURRENCY: 1.5
+  hint: "默认配置，兼顾速度与稳定性"
+
+fast:
+  CONCURRENT_REQUESTS: 2
+  CONCURRENT_REQUESTS_PER_DOMAIN: 1
+  DOWNLOAD_DELAY: 0.7
+  DOUYIN_JITTER_MIN: 0.2
+  DOUYIN_JITTER_MAX: 0.8
+  AUTOTHROTTLE_TARGET_CONCURRENCY: 1.8
+  hint: "已登录 Cookie 稳定时加速 bulk，词间可配 15~20s"
+
+benchmark:
+  CONCURRENT_REQUESTS: 2
+  CONCURRENT_REQUESTS_PER_DOMAIN: 1
+  DOWNLOAD_DELAY: 0.5
+  DOUYIN_JITTER_MIN: 0.1
+  DOUYIN_JITTER_MAX: 0.5
+  AUTOTHROTTLE_TARGET_CONCURRENCY: 2.0
+  hint: "仅压测/内网，易触发 2483，勿长期开启"
+
+limits:
+  safe:
+    max_search_per_run: 50
+    max_users_per_run: 30
+  normal:
+    max_search_per_run: 100
+    max_users_per_run: 50
+  fast:
+    max_search_per_run: 120
+    max_users_per_run: 60

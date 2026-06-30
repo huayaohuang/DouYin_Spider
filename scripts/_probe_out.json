@@ -1,0 +1,5 @@
+{
+  "rc": 0,
+  "stdout": "{\"ok\": false, \"query\": \"电子数码\", \"count\": 0, \"products\": [], \"fetch_mode\": \"http\"}\n",
+  "stderr_tail": "\u001b[32m2026-06-30 18:19:18.899\u001b[0m | \u001b[1mINFO    \u001b[0m | \u001b[36mamazon.crawler\u001b[0m:\u001b[36mcrawl\u001b[0m:\u001b[36m128\u001b[0m - \u001b[1m开始爬取 Amazon [www.amazon.com] 搜索「电子数码」目标 5 条 (mode=http)\u001b[0m\n\u001b[32m2026-06-30 18:19:28.044\u001b[0m | \u001b[31m\u001b[1mERROR   \u001b[0m | \u001b[36mamazon.crawler\u001b[0m:\u001b[36mcrawl\u001b[0m:\u001b[36m153\u001b[0m - \u001b[31m\u001b[1m未获取到商品。可设置 AMAZON_COOKIE 或改用 fetch_mode=browser；站点 www.amazon.com\u001b[0m\n"
+}

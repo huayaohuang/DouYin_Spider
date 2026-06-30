@@ -1,0 +1,30 @@
+# 企业数据分析配置（ODS → DQA → ETL → DWD → DWS）
+# 用法: analysis/enterprise_config.py 自动加载；CLI/Dashboard/bulk 共用
+
+pipeline:
+  analysis_version: "1.0"
+  block_on_quality_fail: true      # 质量不达标阻断下游 ETL/分析
+  min_quality_score: 80
+  use_semantic: true
+  top_n_kol: 20
+  default_niche_keywords:
+    - 美食
+    - 探店
+    - 吃货
+    - 种草
+    - 推荐
+
+sample:
+  min_topic_sample: 500            # 选题研究建议样本（告警阈值）
+  min_topic_sample_warn: 30        # 快速试跑最低可分析样本
+
+dqa:
+  max_zero_digg_ratio: 0.30        # 点赞为 0 占比上限
+  max_empty_title_ratio: 0.15      # 空标题占比上限
+  max_duplicate_ratio: 0.05        # work_id 重复占比上限
+  max_missing_work_id_ratio: 0.02  # 缺 work_id 占比上限
+  max_no_topic_ratio: 0.50         # 无话题标签占比上限
+  min_rows: 1                      # 最少行数
+
+sla:
+  target_completion_ratio: 0.80    # bulk 目标完成率（80% 视为 SLA 通过）

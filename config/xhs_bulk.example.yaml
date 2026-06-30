@@ -1,0 +1,20 @@
+# 小红书批量爬取示例 — 多关键词去重合并
+batch_name: xhs_skincare_bulk
+target_total: 200
+require_num_per_keyword: 40
+delay_between_keywords_sec: 15
+jitter_sec: 5
+sort: general          # general | popular | latest
+headless: false
+resume: true
+block_on_quality_fail: false
+
+keywords:
+  - 平价护肤
+  - 早C晚A
+  - 敏感肌护肤
+  - 油皮护肤
+  - 面霜测评
+
+# 或从文件读取（每行一个关键词，# 开头为注释）
+# keyword_file: config/xhs_keywords.txt

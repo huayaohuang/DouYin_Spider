@@ -1,0 +1,59 @@
+# 小红书推荐选题赛道（按平台特性排序）
+# 小红书 = 搜索种草 + 图文攻略 + 收藏驱动；下列赛道 ROI 最高
+
+tiers:
+  S:
+    description: 强种草、高收藏、搜索流量大
+    niches:
+      - name: 美妆护肤
+        keywords: [平价护肤, 早C晚A, 敏感肌, 油皮护肤, 面霜测评]
+        angles: [成分党测评, 空瓶回购, 学生党平价, 前后对比]
+      - name: 穿搭
+        keywords: [小个子穿搭, 通勤穿搭, 梨形身材, 胶囊衣橱]
+        angles: [一衣多穿, 平价同款, 季节胶囊]
+      - name: 家居软装
+        keywords: [出租屋改造, 收纳, 厨房好物, 氛围感]
+        angles: [百元改造, before/after, 清单体]
+      - name: 探店本地生活
+        keywords: [城市名+探店, 咖啡,  brunch, 小众餐厅]
+        angles: [人均+地址, 避雷/推荐, 拍照机位]
+
+  A:
+    description: 攻略型、收藏率高、长尾搜索
+    niches:
+      - name: 旅行
+        keywords: [城市+攻略, 周末去哪, 自驾, 露营]
+        angles: [路线+预算, 避坑, 机位地图]
+      - name: 母婴
+        keywords: [待产包, 辅食, 绘本, 遛娃]
+        angles: [真实体验, 月龄清单, 红黑榜]
+      - name: 健身减脂
+        keywords: [帕梅拉, 居家健身, 减脂餐, 体态]
+        angles: [跟练打卡, 一周食谱, 前后对比]
+      - name: 学习职场
+        keywords: [考研, 考公, Excel, AI工具]
+        angles: [资料合集, 时间线, 工具清单]
+
+  B:
+    description: 可做但竞争大，需差异化角度
+    niches:
+      - name: 美食教程
+        keywords: [快手菜, 空气炸锅, 便当]
+      - name: 数码好物
+        keywords: [ desk setup, 键盘, 平板生产力]
+      - name: 情感心理
+        keywords: [ 分手挽回, 职场内耗]
+        caution: 易限流，标题需谨慎
+
+# 不适合小红书主战场（更适合抖音）
+avoid_on_xhs:
+  - 纯娱乐段子、明星八卦（抖音更强）
+  - 长直播切片（平台形态不匹配）
+  - 硬新闻热点（除非做图文解读）
+
+analysis_focus:
+  - 收藏率 > 点赞率（种草意愿）
+  - 标题关键词 + 话题标签共现
+  - 封面风格（图文笔记占比）
+  - 评论区「求链接」「已收藏」密度
+  - 腰尾部 KOC 占比（小红书素人种草生态）

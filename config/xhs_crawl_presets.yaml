@@ -1,0 +1,32 @@
+# 小红书 Playwright 采集预设
+# crawl_mode: safe | normal | fast
+
+safe:
+  scroll_wait_ms: 2000
+  poll_wait_ms: 2000
+  login_wait_sec: 90
+  guest_fail_sec: 20
+  keyword_delay_sec: 18
+  jitter_sec: 6
+  reuse_browser: true
+  hint: "低频稳健，适合未验证环境"
+
+normal:
+  scroll_wait_ms: 1400
+  poll_wait_ms: 1200
+  login_wait_sec: 60
+  guest_fail_sec: 15
+  keyword_delay_sec: 12
+  jitter_sec: 4
+  reuse_browser: true
+  hint: "默认 bulk 推荐"
+
+fast:
+  scroll_wait_ms: 900
+  poll_wait_ms: 700
+  login_wait_sec: 45
+  guest_fail_sec: 12
+  keyword_delay_sec: 6
+  jitter_sec: 2
+  reuse_browser: true
+  hint: "已登录 Chrome Profile 下加速多关键词"

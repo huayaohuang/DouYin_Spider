@@ -1,0 +1,12 @@
+[
+  {
+    "name": "main",
+    "cookie": "从浏览器复制的完整 Cookie，需含 sessionid 与 s_v_web_id",
+    "enabled": true
+  },
+  {
+    "name": "backup",
+    "cookie": "备用小号 Cookie",
+    "enabled": false
+  }
+]
