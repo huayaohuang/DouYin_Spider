@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-  Upload DouYin_Spider-master to GitHub (excludes secrets and local crawl data).
+  Upload dianshang_spider to GitHub (excludes secrets and local crawl data).
 
 .USAGE
   1. Copy upload_to_github.config.example.json to upload_to_github.config.json
@@ -12,7 +12,7 @@
     .\scripts\upload_to_github.ps1 -DryRun
 
   With parameters:
-    .\scripts\upload_to_github.ps1 -Username "user" -Token "ghp_xxx" -RepoName "DouYin_Spider"
+    .\scripts\upload_to_github.ps1 -Username "user" -Token "ghp_xxx" -RepoName "dianshang_spider"
 
   Token: https://github.com/settings/tokens (classic, check repo)
 #>
@@ -57,7 +57,7 @@ if (Test-Path $ConfigPath) {
     if ($cfg.skip_create_repo -eq $true) { $SkipCreateRepo = $true }
 }
 
-if (-not $RepoName) { $RepoName = "DouYin_Spider" }
+if (-not $RepoName) { $RepoName = "dianshang_spider" }
 
 Write-Step "Project: $ProjectRoot"
 Write-Host "Repo: $RepoName | Branch: $Branch | Private: $Private | DryRun: $($DryRun.IsPresent)"
