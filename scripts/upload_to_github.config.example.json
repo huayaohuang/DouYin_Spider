@@ -2,9 +2,9 @@
   "github_username": "你的GitHub用户名",
   "github_token": "ghp_xxxxxxxxxxxxxxxxxxxx",
   "repo_name": "dianshang_spider",
-  "repo_description": "多平台电商爬虫：抖音 / 小红书 / Amazon + Dashboard",
+  "repo_description": "多平台电商数据采集：抖音 / 小红书 / Amazon",
   "private": false,
-  "commit_message": "Initial commit: DouYin Spider project",
+  "commit_message": "chore: rename project to dianshang_spider and refresh README",
   "branch": "main",
   "skip_create_repo": false
 }
